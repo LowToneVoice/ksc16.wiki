@@ -30,6 +30,11 @@ git の仕組みが分かってればこれ1つでも十分な気はする。
 
 VS Code ってそこまでやるん！？となったきっかけのようなもの。
 
+### 個別事象
+
+VS Code で pLaTeX を実行すると空の out ディレクトリができて `.aux` なんかが cwd にばら撒かれる問題について。
+- Yahoo! 知恵袋 "vscode を使って wsl上でlatexをコンパイルしたいのですが" <https://detail.chiebukuro.yahoo.co.jp/qa/question_detail/q10247040555>
+
 # $\LaTeX$ のソースコード
 
 ## 図の作成
@@ -73,6 +78,7 @@ VS Code ってそこまでやるん！？となったきっかけのようなも
 ## パッケージ
 
 - "使ってはいけない LaTeX のコマンド・パッケージ・作法" 丸田一郎 <https://ichiro-maruta.blogspot.com/2013/03/latex.html>
+- Qiita "TeXだけでpdfファイルを結合する" @BOACK <https://qiita.com/BOACK/items/b4d2287e84c781e7f9e1>
 
 # $\TeX$ ファイルのコンパイル
 
@@ -95,3 +101,5 @@ VS Code ってそこまでやるん！？となったきっかけのようなも
 `maketitle` ってどうすりゃええの？となったときに。
 結論、`titling` パッケージが全て解決してくれる。
 - StackExchange "To have two titles in the document at different pages with the same style" <https://tex.stackexchange.com/questions/161112/to-have-two-titles-in-the-document-at-different-pages-with-the-same-style>
+
+## 
