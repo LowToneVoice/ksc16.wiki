@@ -18,9 +18,7 @@
 
 ## GitHub 入門
 
-- Hatena blog "【
-***
-超入門】初心者のためのGitとGitHubの使い方" itoken1013 <https://tech-blog.rakus.co.jp/entry/20200529/git>
+- Hatena blog "【超入門】初心者のためのGitとGitHubの使い方" itoken1013 <https://tech-blog.rakus.co.jp/entry/20200529/git>
 
 git の仕組みが分かってればこれ1つでも十分な気はする。
 
