@@ -1,1 +1,1 @@
-Welcome to the ksc16 wiki!
+[Useful Contents](https://github.com/LowToneVoice/ksc16/wiki/Useful-contents) に色々載せた。
