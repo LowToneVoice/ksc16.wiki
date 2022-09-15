@@ -22,6 +22,13 @@
 
 git の仕組みが分かってればこれ1つでも十分な気はする。
 
+- Zenn "GitHub Actions で論文 PDF を生成・配信する" Jun Kato <https://zenn.dev/junkato/articles/github-actions-to-generate-pdfs-for-pages>
+- Qiita "GitHub Actions で TeX をコンパイル・PDF 化してタグ付きリリースする話" @denkiuo604 <https://qiita.com/denkiuo604/items/137a1b3fc1955cfb9c58>
+
+ちょっと驚くくらいに高機能になってる。
+どうやらGitHubで $\LaTeX$ コンパイルができるらしい。
+ヤバい。
+
 ## VS Code 対応
 
 - note "VSCodeをgitとGitHubと連携してみる for Mac" 游貴 <https://note.com/cd_ss_829/n/n4e7d80723381>
@@ -75,8 +82,14 @@ VS Code で pLaTeX を実行すると空の out ディレクトリができて `
 
 ## パッケージ
 
+お作法
 - "使ってはいけない LaTeX のコマンド・パッケージ・作法" 丸田一郎 <https://ichiro-maruta.blogspot.com/2013/03/latex.html>
+
+pdf統合
 - Qiita "TeXだけでpdfファイルを結合する" @BOACK <https://qiita.com/BOACK/items/b4d2287e84c781e7f9e1>
+
+綺麗な表の作り方
+- 天地有情 [LaTeX] booktabs --- テーブルに横罫線を引く <https://konoyonohana.blog.fc2.com/blog-entry-339.html>
 
 # $\TeX$ ファイルのコンパイル
 
